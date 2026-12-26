@@ -105,6 +105,9 @@ servo-pwm-fpga/
 
 ## Video demo
 
-▶️ [Xem video demo](video/demo_servo.mp4)
+Gạt công tắc SW1, SW0 lần lượt 00 → 01 → 10 → 11: LED LD0 → LD3 sáng tương ứng, servo quay tới 0° → 60° → 120° → 180° và giữ ổn định tại mỗi vị trí.
 
-*(Nếu video lớn hơn 25 MB và để ở Releases, YouTube hoặc Google Drive, thay link trên bằng link đó.)*
+
+https://github.com/user-attachments/assets/b349d70f-f6b8-4a7f-b38c-a71ab3f65a10
+
+
