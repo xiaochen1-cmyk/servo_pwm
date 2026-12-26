@@ -1,0 +1,7 @@
+Vivado Simulator 2019.2
+Time resolution is 1 ps
+sw = 00 | led = 0001 | Ton = 0.5000 ms | T = 20.000 ms
+sw = 01 | led = 0010 | Ton = 1.1333 ms | T = 20.000 ms
+sw = 10 | led = 0100 | Ton = 1.7667 ms | T = 20.000 ms
+sw = 11 | led = 1000 | Ton = 2.4000 ms | T = 20.000 ms
+$finish called at time : 220000105 ns : File "D:/servo_rtl/servo_rtl.srcs/sim_1/new/tb_top.v" Line 34
